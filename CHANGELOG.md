@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.77.1](https://github.com/aquasecurity/trivy/compare/v0.77.0...v0.77.1) (2026-12-02)
+
+
+### Bug Fixes
+
+* **arm:** read database firewall rules from child and top-level resources ([#11664](https://github.com/aquasecurity/trivy/issues/11664)) ([bf10001](https://github.com/aquasecurity/trivy/commit/bf100010f98ef58e75f5657cf9b36ee74fbd0841))
+
 ## [0.77.0](https://github.com/aquasecurity/trivy/compare/v0.76.0...v0.77.0) (2026-12-01)
 
 
